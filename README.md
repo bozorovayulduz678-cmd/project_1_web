@@ -1,0 +1,1 @@
+Men Bozorova Yulduz HTML va Css dan foydalangan holda 
